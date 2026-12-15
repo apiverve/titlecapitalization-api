@@ -1,6 +1,6 @@
 name: apiverve_titlecapitalization
 description: "Title Case Converter formats text strings into specific editorial style guidelines and capitalization standards. Send raw headline text and a chosen rule set like APA, Chicago, or AP to receive properly capitalized copy."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/titlecapitalization?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/titlecapitalization-api/tree/main/dart
 
